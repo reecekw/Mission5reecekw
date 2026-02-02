@@ -7,7 +7,7 @@ $(document).ready(function () {
 
         // Validation: Positive number check 
         if (isNaN(hours) || hours <= 0 || hours % 1 !== 0) {
-            alert("Please enter a valid positive number of hours.");
+            alert("Please enter a valid positive integer for number of hours.");
             $("#totalOutput").text(""); // Clear previous output
             return;
         }
